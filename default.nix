@@ -1,6 +1,6 @@
 { lib, pkgs }:
 
-pkgs.runCommand "wetter-1.0" {
+pkgs.runCommand "wetter-1.0.1" {
 } /* sh */ ''
   ${pkgs.coreutils}/bin/mkdir -p $out/bin
   ${pkgs.gnused}/bin/sed \
